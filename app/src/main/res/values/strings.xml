@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Settings</string>
+    <string name="menu_more">More</string>
+    <string name="menu_developer_options">Developer options</string>
+
+    <string name="dev_dialog_title">Developer options</string>
+    <string name="dev_dialog_message">Experimental runtime flags may affect app stability or power consumption. Continue?</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_continue">Continue</string>
+
+    <string name="row_network_title">Network &amp; internet</string>
+    <string name="row_network_subtitle">Wi-Fi, mobile, hotspot</string>
+
+    <string name="row_connected_title">Connected devices</string>
+    <string name="row_connected_subtitle">Bluetooth, pairing</string>
+
+    <string name="row_display_title">Display</string>
+    <string name="row_display_subtitle">Brightness, dark theme, timeout</string>
+
+    <string name="row_sound_title">Sound &amp; vibration</string>
+    <string name="row_sound_subtitle">Volume, haptics, ringtone</string>
+
+    <string name="row_storage_title">Storage</string>
+    <string name="row_storage_subtitle">Space used, cached data</string>
+
+    <string name="row_security_title">Security &amp; privacy</string>
+    <string name="row_security_subtitle">Screen lock, permissions</string>
+
+    <string name="row_about_title">About device</string>
+    <string name="row_about_subtitle">Version, model, status</string>
+</resources>

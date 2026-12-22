@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0c0c0c</color>
+    <color name="surface_row">#141414</color>
+    <color name="divider">#242424</color>
+    <color name="ripple_row">#2a2a2a</color>
+    <color name="text_primary">#eaeaea</color>
+    <color name="text_secondary">#8e8e8e</color>
+    <color name="icon_tint">#cfcfcf</color>
+</resources>

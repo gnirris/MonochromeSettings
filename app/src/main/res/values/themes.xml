@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MonochromeSettings" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/text_primary</item>
+        <item name="colorOnPrimary">@color/bg_primary</item>
+        <item name="colorSecondary">@color/text_secondary</item>
+        <item name="colorOnSecondary">@color/bg_primary</item>
+        <item name="colorSurface">@color/surface_row</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_row</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/divider</item>
+        <item name="colorControlHighlight">@color/ripple_row</item>
+
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <item name="popupMenuStyle">@style/Widget.Monochrome.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.Monochrome.PopupMenu</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Monochrome.AlertDialog</item>
+    </style>
+
+    <style name="Theme.MonochromeSettings.WebClient" parent="Theme.MonochromeSettings">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="Widget.Monochrome.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup_menu</item>
+    </style>
+
+    <style name="ThemeOverlay.Monochrome.AlertDialog" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:colorBackground">@color/surface_row</item>
+        <item name="colorBackgroundFloating">@color/surface_row</item>
+        <item name="colorAccent">@color/text_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Monochrome.DialogButton.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Monochrome.DialogButton.Negative</item>
+    </style>
+
+    <style name="Widget.Monochrome.DialogButton.Positive" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Monochrome.DialogButton.Negative" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>
